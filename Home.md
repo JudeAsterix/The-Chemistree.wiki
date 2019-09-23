@@ -1,1 +1,1 @@
-# The Chemistree ### A Web Application by Jude Andre
+# The Chemistree <h3>A Web Application by Jude Andre</h3>
